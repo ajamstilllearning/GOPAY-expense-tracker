@@ -4,7 +4,8 @@ Pencatat pengeluaran pribadi **otomatis dan 100% gratis**: setiap pembayaran QRI
 
 > *English summary:* Free personal expense tracker. Android notifications (GoPay, Jago, DANA, banks) are forwarded by MacroDroid to a Google Apps Script web app, which parses them into Google Sheets with de-duplication and emails a daily PDF report. Docs are in Indonesian.
 
-![Arsitektur](docs/images/architecture.svg)
+<img width="1101" height="190" alt="image" src="https://github.com/user-attachments/assets/ca8088e4-9eb3-4c8d-8112-fcafbc0de300" />
+
 
 ## Fitur
 
