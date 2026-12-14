@@ -22,7 +22,7 @@ Pencatat pengeluaran pribadi **otomatis dan 100% gratis**: setiap pembayaran QRI
 | Hal | Penjelasan |
 |---|---|
 | **Hanya Android** | Pembaca notifikasi memakai MacroDroid. iPhone tidak bisa memakai jalur ini. |
-| **Format notifikasi bisa berbeda** | Teks notifikasi GoPay, Jago, DANA, dsb. bisa berubah kapan saja. Jika nama merchant tidak terbaca, Anda cukup menyesuaikan satu pola Regex ([panduan](docs/04-sesuaikan-parser.md)). Nominal hampir selalu tetap terbaca. |
+| **Format notifikasi bisa berbeda** | Teks notifikasi GoPay, Jago, DANA, dsb. bisa berubah kapan saja. Jika nama merchant tidak terbaca, Anda cukup menyesuaikan satu pola Regex |
 | **Email GoPay tidak dijamin ada** | Karena itu jalur utama adalah notifikasi HP, bukan email. |
 | **MacroDroid gratis cukup** | Hanya butuh 1 macro. Menu bisa berbeda antar versi; panduan memakai nama bahasa Inggris dan menyertakan tangkapan layar asli. |
 | **HP harus menyala dan ada internet** | Jika HP mati atau offline saat transaksi, kiriman tidak sampai. |
