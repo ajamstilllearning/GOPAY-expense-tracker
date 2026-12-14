@@ -1,4 +1,4 @@
-# GoPay Sheets Tracker
+# GoPay Expense Tracker
 
 Pencatat pengeluaran pribadi **otomatis dan 100% gratis**: setiap pembayaran QRIS atau transfer di HP Android langsung menjadi satu baris di Google Sheets, dan setiap malam Anda menerima **laporan PDF harian** lewat email.
 
